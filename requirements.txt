@@ -1,0 +1,9 @@
+# Core dependencies — the agent runs with ZERO external dependencies
+# using the rule-based planner (no install needed beyond stdlib).
+
+# Optional, for richer numeric analysis in analyze_data():
+pandas>=2.0
+
+# Optional, only needed if you want LLM-based planning instead of
+# the rule-based fallback (set ANTHROPIC_API_KEY as an env var too):
+anthropic>=0.30

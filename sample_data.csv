@@ -1,0 +1,8 @@
+order_id,customer,amount,region
+1001,Alice,250,South
+1002,Bob,,North
+1003,Carol,180,East
+1003,Carol,180,East
+1004,Dave,999,West
+1005,Eve,45,North
+1006,Frank,300
